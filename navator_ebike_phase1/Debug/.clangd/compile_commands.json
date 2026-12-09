@@ -1,0 +1,32 @@
+[
+   {
+      "directory" : "C:/Users/PJ/workspace_ccstheia/navator_ebike_phase1/Debug",
+      "command"   : "clang++ -I\"C:/Users/PJ/workspace_ccstheia/navator_ebike_phase1\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295/examples/boards/ek-tm4c123gxl-boostxl-kentec-s1\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -I\"C:/ti/ccs2110/ccs/tools/compiler/include\" -Dccs=\"ccs\" -DPART_TM4C123GH6PM -DTARGET_IS_TM4C123_RB1 -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/examples/boards/ek-tm4c123gxl-boostxl-kentec-s1/drivers/Kentec320x240x16_ssd2119_spi.c"
+   },
+   {
+      "directory" : "C:/Users/PJ/workspace_ccstheia/navator_ebike_phase1/Debug",
+      "command"   : "clang++ -I\"C:/Users/PJ/workspace_ccstheia/navator_ebike_phase1\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295/examples/boards/ek-tm4c123gxl-boostxl-kentec-s1\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -I\"C:/ti/ccs2110/ccs/tools/compiler/include\" -Dccs=\"ccs\" -DPART_TM4C123GH6PM -DTARGET_IS_TM4C123_RB1 -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/examples/boards/ek-tm4c123gxl-boostxl-kentec-s1/drivers/touch.c"
+   },
+   {
+      "directory" : "C:/Users/PJ/workspace_ccstheia/navator_ebike_phase1/Debug",
+      "command"   : "clang++ -I\"C:/Users/PJ/workspace_ccstheia/navator_ebike_phase1\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295/examples/boards/ek-tm4c123gxl-boostxl-kentec-s1\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -I\"C:/ti/ccs2110/ccs/tools/compiler/include\" -Dccs=\"ccs\" -DPART_TM4C123GH6PM -DTARGET_IS_TM4C123_RB1 -xc",
+      "file"      : "C:/Users/PJ/workspace_ccstheia/navator_ebike_phase1/grlib_demo.c"
+   },
+   {
+      "directory" : "C:/Users/PJ/workspace_ccstheia/navator_ebike_phase1/Debug",
+      "command"   : "clang++ -I\"C:/Users/PJ/workspace_ccstheia/navator_ebike_phase1\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295/examples/boards/ek-tm4c123gxl-boostxl-kentec-s1\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -I\"C:/ti/ccs2110/ccs/tools/compiler/include\" -Dccs=\"ccs\" -DPART_TM4C123GH6PM -DTARGET_IS_TM4C123_RB1 -xc",
+      "file"      : "C:/Users/PJ/workspace_ccstheia/navator_ebike_phase1/images.c"
+   },
+   {
+      "directory" : "C:/Users/PJ/workspace_ccstheia/navator_ebike_phase1/Debug",
+      "command"   : "clang++ -I\"C:/Users/PJ/workspace_ccstheia/navator_ebike_phase1\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295/examples/boards/ek-tm4c123gxl-boostxl-kentec-s1\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -I\"C:/ti/ccs2110/ccs/tools/compiler/include\" -Dccs=\"ccs\" -DPART_TM4C123GH6PM -DTARGET_IS_TM4C123_RB1 -xc",
+      "file"      : "C:/Users/PJ/workspace_ccstheia/navator_ebike_phase1/startup_ccs.c"
+   },
+   {
+      "directory" : "C:/Users/PJ/workspace_ccstheia/navator_ebike_phase1/Debug",
+      "command"   : "clang++ -I\"C:/Users/PJ/workspace_ccstheia/navator_ebike_phase1\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295/examples/boards/ek-tm4c123gxl-boostxl-kentec-s1\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -I\"C:/ti/ccs2110/ccs/tools/compiler/include\" -Dccs=\"ccs\" -DPART_TM4C123GH6PM -DTARGET_IS_TM4C123_RB1 -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/utils/ustdlib.c"
+   }
+]
